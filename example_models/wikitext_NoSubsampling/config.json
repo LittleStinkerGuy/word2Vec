@@ -1,0 +1,10 @@
+{
+  "embed_dim": 100,
+  "window": 5,
+  "epochs": 5,
+  "min_count": 10,
+  "neg_samples": 5,
+  "vocab_size": 114452,
+  "corpus_dir": "/Users/daniel/Developer/word2Vec/wikitext_data",
+  "n_corpus_docs": 257848
+}
